@@ -1,0 +1,17 @@
+# Jupyter y Python
+.ipynb_checkpoints/
+__pycache__/
+
+# FreeCAD
+*.FCBak
+
+# KiCad
+*.kicad_prl
+*-backups/
+fp-info-cache
+~*.lck
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
